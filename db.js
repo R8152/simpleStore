@@ -3,7 +3,7 @@ import dotenv from "dotenv";
 
 dotenv.config()
 const sequelize = new Sequelize({
-    password: process.env.DB_PASSPORT,
+    password: process.env.DB_PASSWORD,
     port: process.env.DB_PORT,
     username: process.env.DB_USER,
     database: process.env.DB_NAME,
@@ -11,7 +11,6 @@ const sequelize = new Sequelize({
     dialect: 'postgres'
 });
 
-console.log(process.env.DB_NAME)
 
 try {
     await sequelize.authenticate();
