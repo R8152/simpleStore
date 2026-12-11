@@ -4,6 +4,6 @@ import * as usersController from '../controllers/usersController.js'
 
 const router = Router()
 
-router.post('/register', usersController)
-router.post('/login', usersController)
+router.post('/register', usersController.registerUser)
+router.post('/login', usersController.loginUser)
 export default router
