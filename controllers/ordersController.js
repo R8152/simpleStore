@@ -22,8 +22,8 @@ const getOrderbyId = async(req, res) => {
 const createOrder = async(req, res) => {
     try {
         const {userID, productID, quantity, unitPrice} = req.body
-        const order = await order.create({userID, productID, quantity, unitPrice})
-        return res.status(201).send(order);
+        const newOrder = await order.create({userID, productID, quantity, unitPrice})
+        return res.status(201).send(newOrder);
     } catch (error) {
         return res.status(500).json({
             mensagem: "Erro de gravação da ordem",
