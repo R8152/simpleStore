@@ -17,8 +17,8 @@ const getProductById = async(req, res) => {
 const createProduct = async(req, res) => {
     try {
         const {name, description, price, stock, active} = req.body
-        const product = await product.create({name, description, price, stock, active})
-        return res.status(201).send(product)
+        const newProduct = await product.create({name, description, price, stock, active})
+        return res.status(201).send(newProduct)
     } catch (error) {
         return res.status(500).send("Erro na requisição", error)
     }
