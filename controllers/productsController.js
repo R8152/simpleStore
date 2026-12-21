@@ -20,7 +20,8 @@ const createProduct = async(req, res) => {
         const newProduct = await product.create({name, description, price, stock, active})
         return res.status(201).send(newProduct)
     } catch (error) {
-        return res.status(500).send("Erro na requisição", error)
+        console.log(error)
+        return res.status(500).send("Erro na requisição", error.message)
     }
 }
 const updateProduct = async(req, res) => {
