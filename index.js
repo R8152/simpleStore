@@ -14,6 +14,6 @@ app.use("/orders", ordersRoute)
 app.use((req, res) => {
     res.send("Rota não encontrada")
 })
-app.listen(5432,()=> {
-    console.log("Servidor rodando na http://localhost:5432")
+app.listen(3000,()=> {
+    console.log("Servidor rodando na http://localhost:3000")
 })
